@@ -1,0 +1,15 @@
+*.bed
+*.narrowPeak
+*.broadPeak
+*.fa
+*.fasta
+*.fai
+*.feather
+*.pt
+*.bin
+*.safetensors
+__pycache__/
+*.pyc
+logs/
+*.csv
+*.png
